@@ -1,0 +1,31 @@
+{
+	"info": {
+		"_postman_id": "cb87708e-2971-4daf-bd41-590d23648211",
+		"name": "Productos API - Byron",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49392392",
+		"_collection_link": "https://bmijangosm1-8143888.postman.co/workspace/BYRON-JOSUE-MIJANGOS-MORALES's-~2ef4cc95-e1f8-4580-8e1f-ae4499dc461b/collection/49392392-cb87708e-2971-4daf-bd41-590d23648211?action=share&source=collection_link&creator=49392392"
+	},
+	"item": [
+		{
+			"name": "1. Listar Productos",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/productos",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"productos"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
